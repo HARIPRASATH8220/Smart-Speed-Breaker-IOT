@@ -35,4 +35,4 @@ This project is an **IoT-enabled Smart Speed Breaker system** designed to automa
 ---
 
 ### Designed by
-**RAMANA GANTHAN S.**
+**HARIPRASATH.E**
